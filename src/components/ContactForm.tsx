@@ -27,22 +27,11 @@ export default function ContactForm() {
     e.preventDefault();
     setStatus('loading');
 
-    try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
-      });
-
-      if (res.ok) {
-        setStatus('success');
-        setFormData({ name: '', email: '', phone: '', eventType: '', guests: '', message: '' });
-      } else {
-        setStatus('error');
-      }
-    } catch {
-      setStatus('error');
-    }
+    // Simulate a mock submission without any API/Database
+    setTimeout(() => {
+      setStatus('success');
+      setFormData({ name: '', email: '', phone: '', eventType: '', guests: '', message: '' });
+    }, 1500);
   };
 
   if (status === 'success') {
