@@ -28,7 +28,7 @@ export default function AnimatedSection({
   margin = '0px',
 }: AnimatedSectionProps) {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin, amount: threshold });
+  const isInView = useInView(ref, { once: true, margin: margin as any, amount: threshold });
 
   return (
     <motion.div
