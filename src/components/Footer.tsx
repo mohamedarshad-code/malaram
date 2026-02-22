@@ -66,9 +66,9 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a href="mailto:malaramcaterers@gmail.com" className="flex items-center gap-3 text-sm text-white/70 hover:text-muted-gold transition-colors">
+                <a href="mailto:naresh@malaram.in" className="flex items-center gap-3 text-sm text-white/70 hover:text-muted-gold transition-colors">
                   <Mail size={16} className="text-muted-gold shrink-0" />
-                  malaramcaterers@gmail.com
+                  naresh@malaram.in
                 </a>
               </li>
               <li className="flex items-center gap-3 text-sm text-white/70">

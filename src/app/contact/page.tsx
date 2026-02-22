@@ -20,8 +20,8 @@ const contactInfo = [
   {
     icon: Mail,
     title: 'Email Us',
-    lines: ['malaramcaterers@gmail.com'],
-    href: 'mailto:malaramcaterers@gmail.com',
+    lines: ['naresh@malaram.in'],
+    href: 'mailto:naresh@malaram.in',
   },
   {
     icon: Clock,
